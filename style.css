@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    background-color: #f5f3e7;
+    font-family: Georgia, serif;
+    color: #1b1b1b;
+}
+
+/* HERO SECTION */
+header {
+    background-color: #0b6623;
+    color: #f4c542;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 56px;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 22px;
+    margin-top: 18px;
+    color: white;
+}
+
+/* MAIN CONTENT SECTIONS */
+section {
+    background-color: white;
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 50px;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* HEADINGS */
+h2 {
+    color: #0b6623;
+    font-size: 34px;
+    border-left: 8px solid #f4c542;
+    padding-left: 15px;
+    margin-bottom: 20px;
+}
+
+/* PARAGRAPHS */
+p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* VISUALISATION CONTAINERS */
+#vis1,
+#vis2,
+#vis3,
+#vis4,
+#vis5,
+#vis6,
+#vis7,
+#vis8,
+#vis9,
+#vis10 {
+    margin-top: 30px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #0b6623;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 60px;
+}
